@@ -2,10 +2,10 @@ Welcome to the Hydraulic wiki!
 Данное вики создаётся для помощи студентам-гидравликам.
 
 # Разделы:
-* Механика жидкости и газа
-* Объемные гидромашины
-* Лопастные(динамические) гидромашины
-* Гидропривод
-* Гидроавтоматика
-* Литература
-* Программы
+* [Механика жидкости и газа](https://github.com/Rerif/Hydraulic/wiki/Механика-жидкости-и-газа)
+* [Объемные гидромашины](https://github.com/Rerif/Hydraulic/wiki/Объемные-гидромашины)
+* [Лопастные(динамические) гидромашины](https://github.com/Rerif/Hydraulic/wiki/Лопастные(динамические)-гидромашины)
+* [Гидропривод](https://github.com/Rerif/Hydraulic/wiki/Гидропривод)
+* [Гидроавтоматика](https://github.com/Rerif/Hydraulic/wiki/Гидроавтоматика)
+* [Литература](https://github.com/Rerif/Hydraulic/wiki/Литература)
+* [Программы](https://github.com/Rerif/Hydraulic/wiki/Программы)
