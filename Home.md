@@ -10,3 +10,4 @@ Welcome to the Hydraulic wiki!
 * [Гидроавтоматика](https://github.com/Rerif/Hydraulic/wiki/Гидроавтоматика)
 * [Литература](https://github.com/Rerif/Hydraulic/wiki/Литература)
 * [Программы](https://github.com/Rerif/Hydraulic/wiki/Программы)
+* [Статьи](https://github.com/Rerif/Hydraulic/wiki/Статьи)
