@@ -2,7 +2,7 @@ Welcome to the Hydraulic wiki!
 
 Данное вики создаётся для помощи студентам-гидравликам.
 
-# Разделы:
+##  Разделы:
 * [Механика жидкости и газа](https://github.com/Rerif/Hydraulic/wiki/Механика-жидкости-и-газа)
 * [Объемные гидромашины](https://github.com/Rerif/Hydraulic/wiki/Объемные-гидромашины)
 * [Лопастные(динамические) гидромашины](https://github.com/Rerif/Hydraulic/wiki/Лопастные(динамические)-гидромашины)
