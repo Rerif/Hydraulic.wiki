@@ -11,4 +11,4 @@ Welcome to the Hydraulic wiki!
 * [Статьи](https://github.com/Rerif/Hydraulic/wiki/Статьи)
 * [Литература](https://github.com/Rerif/Hydraulic/wiki/Литература)
 * [Программы](https://github.com/Rerif/Hydraulic/wiki/Программы)
-* [Ссылки](https://github.com/Rerif/Hydraulic/wiki/Ссылки)
+* [Полезные ссылки](https://github.com/Rerif/Hydraulic/wiki/Полезные-ссылки)
